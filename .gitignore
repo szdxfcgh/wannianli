@@ -1,0 +1,8 @@
+# Keil MDK build outputs
+Objects/
+Listings/
+DebugConfig/
+EventRecorderStub.scvd
+
+# User-specific GUI settings
+*.uvguix*
